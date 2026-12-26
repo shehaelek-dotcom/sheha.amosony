@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>عمو سوني - GoldHEN</title>
+<title>PS4 9.00-14.05 Jailbreak</title>
 <style>
 /* ===== UI: base & layout (options rail width: 23rem; keep .wrap padding-right, .ver-pill right and #footer right in sync) ===== */
 *{margin:0;padding:0;-webkit-box-sizing:border-box;box-sizing:border-box}
@@ -277,7 +277,7 @@ window.jailbreakSuccess = function () {
     <main class="main">
       <section class="hero card home-panel" id="homeCard">
         <div class="home-deco" aria-hidden="true">
-          <div class="home-title">عمو سوني لديكم لا خوف عليكم</div>
+          <div class="home-title"><span class="wk">PS4</span> 9.00 - 14.05 Jailbreak</div>
           <div class="home-div">
             <i></i>
             <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
@@ -290,7 +290,7 @@ window.jailbreakSuccess = function () {
           </div>
         </div>
         <div class="startrow">
-<button id="run" type="button">عمو سوني لديكم لا خوف عليكم</button>
+          <button id="run" type="button">Start</button>
         </div>
         <p id="sub" aria-live="polite">Press Start when ready</p>
       </section>
@@ -309,7 +309,7 @@ window.jailbreakSuccess = function () {
   <main id="loader" hidden>
     <section class="hero card center postjb-card home-panel">
       <div class="home-deco" aria-hidden="true">
-<div class="home-title" id="titleMsg">عمو سوني لديكم لا خوف عليكم</div>
+        <div class="home-title" id="titleMsg"><span class="wk">PS4</span> 9.00 - 14.05 Jailbreak</div>
         <div class="home-div">
           <i></i>
           <svg class="home-lock" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
@@ -825,9 +825,11 @@ window.jailbreakSuccess = function () {
     setText('ldChain', CHAIN);
     if (fw && fw !== '-') {
       setText('appVer', '9.00-14.05');
-      var ht = document.querySelector('.home-title');if (ht) ht.textContent = 'عمو سوني لديكم لا خوف عليكم';
+      var ht = document.querySelector('.home-title');
+      if (ht) ht.innerHTML = '<span class="wk">PS4</span> ' + fw + ' Jailbreak';
       var tm = document.getElementById('titleMsg');
-      if (tm) tm.textContent = 'عمو سوني لديكم لا خوف عليكم';
+      if (tm) tm.innerHTML = '<span class="wk">PS4</span> ' + fw + ' Jailbreak';
+      var ph = document.getElementById('payloadHint');
       if (ph) ph.textContent = 'GoldHEN for FW ' + fw;
     }
   }
