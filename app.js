@@ -12,8 +12,10 @@ const records = {
 const firmware = document.getElementById('firmware');
 const button = document.getElementById('checkBtn');
 const result = document.getElementById('result');
+const jailbreakBtn = document.getElementById('jailbreakBtn');
 button.addEventListener('click', () => {
   const version = firmware.value;
+  jailbreakBtn.hidden = version !== '14.02';
   if (!version) {
     result.className = 'result warn';
     result.querySelector('.result-icon').textContent = '!';
